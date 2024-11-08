@@ -1,3 +1,5 @@
+[101 Real-World Generative AI Use Cases from Industry Leaders](https://cloud.google.com/transform/101‐real‐world‐generative‐ai‐use‐cases‐from‐industry‐leaders)
+
 # The Rise of Generative AI: Real-World Applications Transforming Industries
 
 In recent months, generative AI has moved beyond novelty chatbots and witty responses to become a transformative force in the enterprise world. As a professional in the tech industry, I've been closely following these developments, and I'm excited to share some insights on how leading organizations are leveraging this technology to drive innovation and efficiency.
