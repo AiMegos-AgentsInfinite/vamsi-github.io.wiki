@@ -1,4 +1,3 @@
-[101 Real-World Generative AI Use Cases from Industry Leaders](https://cloud.google.com/transform/101‐real‐world‐generative‐ai‐use‐cases‐from‐industry‐leaders)
 
 # The Rise of Generative AI: Real-World Applications Transforming Industries
 
@@ -33,3 +32,5 @@ These implementations are not just technological showcases; they're driving real
 As we move forward, it's clear that generative AI will continue to reshape how businesses operate. The ability to create AI agents that can understand context, make decisions, and take actions opens up a world of possibilities across industries.
 
 For professionals in any field, staying informed about these developments is crucial. Whether you're in tech, marketing, healthcare, or finance, generative AI is likely to impact your industry in the coming years.
+
+Ref: [101 Real-World Generative AI Use Cases from Industry Leaders](https://cloud.google.com/transform/101‐real‐world‐generative‐ai‐use‐cases‐from‐industry‐leaders)
